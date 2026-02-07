@@ -1,0 +1,89 @@
+:root {
+  --primary-teal: #12828b;
+  --bg-light-blue: #e3f2f4;
+  --dark-navy: #0d1b3e;
+  --white: #ffffff;
+  --text-gray: #666;
+}
+
+.services-container {
+  direction: rtl;
+  padding: 60px 5%;
+  background-color: var(--white);
+  font-family: "Cairo", sans-serif;
+}
+
+.services-header {
+  text-align: right;
+  margin-bottom: 50px;
+  padding-right: 20px;
+}
+
+.services-subtitle {
+  color: black;
+  font-size: 1rem;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.services-subtitle::before {
+  content: "- ";
+}
+
+.services-title {
+  font-size: 2.2rem;
+  color: var(--dark-navy);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.service-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px; 
+  background-color: var(--bg-light-blue);
+  border-radius: 20px; 
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+.highlight {
+  /* تلوين الخلفية بتدرج يحاكي قلم التحديد */
+  background: linear-gradient(120deg, rgba(18, 130, 139, 0.2) 0%, rgba(18, 130, 139, 0.2) 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 40%; /* يتحكم في سمك التظليل */
+  background-position: 0 80%; /* يتحكم في مكان التظليل تحت الكلمة */
+  padding: 0 4px;
+  display: inline-block;
+}
+
+.service-button:hover {
+  transform: translateY(-3px);
+  background-color: #d1e9ec;
+}
+
+.service-button-text {
+  color: var(--dark-navy);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.service-button.full-width {
+  grid-column: span 2;
+}
+
+.promo-section {
+  text-align: right;
+  margin-bottom: 60px;
+  padding-right: 20px;
+}
+
+.promo-text {
+  font-size: 1.8rem;
+  color: var(--dark-navy);
+  font-weight: 800;
+  line-height: 1.5;
+}

@@ -1,0 +1,249 @@
+
+
+.contact-section {
+  position: relative;
+  padding: 100px 20px;
+  background-color: #eaf6fb;
+  overflow: hidden;
+  font-family: "Cairo", sans-serif;
+}
+
+/* ===============================
+   Decorative Shapes
+================================ */
+
+.spiral-shape,
+.dots-shape,
+.zigzag-shape {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.spiral-shape {
+  top: 5%;
+  right: 3%;
+  width: 150px;
+}
+
+.spiral-shape img {
+  width: 100%;
+}
+
+.dots-shape {
+  bottom: 8%;
+  left: 3%;
+  width: 100px;
+}
+
+.dots-shape img {
+  width: 100%;
+}
+
+.zigzag-shape {
+  bottom: 18%;
+  right: 8%;
+  width: 130px;
+  opacity: 0.6;
+}
+
+.zigzag-shape img {
+  width: 100%;
+}
+
+/* ===============================
+   Container
+================================ */
+
+.contact-container {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===============================
+   Card
+================================ */
+
+.contact-card {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 30px;
+  background-color: #148892;
+  padding: 40px;
+
+}
+
+/* ===============================
+   Right Side – Form
+================================ */
+
+.contact-form-side {
+  background-color:#148892;
+
+  padding: 35px;
+  color: #fff;
+}
+
+.form-title {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.form-subtitle {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 25px;
+}
+
+.actual-form input,
+.actual-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+.actual-form textarea {
+  resize: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #021c2a;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #03283c;
+}
+
+/* ===============================
+   Left Side – Map & Info
+================================ */
+
+.contact-info-side {
+  color: #fff;
+}
+
+.map-container {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.map-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-wrapper {
+  width: 50px;
+  height: 50px;
+  background-color: #040C2B;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-wrapper img {
+  width: 23.52px;
+}
+
+.info-text {
+  font-size: 14px;
+}
+
+/* ===============================
+   WhatsApp Floating Button
+================================ */
+
+.whatsapp-float-link {
+  position: fixed;
+  bottom: 25px;
+  left: 25px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+  transition: 0.3s;
+}
+
+.whatsapp-float-link:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-float-link img {
+  width: 35px;
+}
+
+/* ===============================
+   Responsive – Tablet
+================================ */
+
+@media (max-width: 992px) {
+  .contact-card {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-section {
+    padding: 70px 15px;
+  }
+}
+
+/* ===============================
+   Responsive – Mobile
+================================ */
+
+@media (max-width: 576px) {
+  .contact-card {
+    padding: 25px;
+  }
+
+  .contact-form-side {
+    padding: 25px;
+  }
+
+  .form-title {
+    font-size: 24px;
+  }
+
+  .map-container {
+    height: 200px;
+  }
+
+  .whatsapp-float-link {
+    width: 55px;
+    height: 55px;
+    bottom: 20px;
+    left: 20px;
+  }
+}

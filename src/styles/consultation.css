@@ -1,0 +1,176 @@
+.consult-section {
+  padding: 100px 0;
+  background-color: #f8fdfe;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.consult-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 5;
+}
+
+.consult-content-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.consult-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: right;
+}
+
+.consult-badge {
+  background: #E6D9F7;
+  color: #6C5CE7;
+  padding: 5px 15px;
+  width: 200px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.consult-title {
+  font-size: 2.5rem;
+  color: #0D1B3E;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.text-highlight {
+  color: #25B6BA;
+}
+
+.consult-desc {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.consult-features {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.feat-icon {
+  color: #25B6BA;
+  font-weight: bold;
+}
+
+.consult-form-card {
+  flex: 0.8;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  border: 1px solid #f0f0f0;
+}
+
+.consult-form-card h3 {
+  margin-bottom: 25px;
+  color: #0D1B3E;
+  text-align: center;
+}
+
+.input-field {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-field label {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #333;
+  text-align: right;
+}
+
+.input-field input, 
+.input-field select, 
+.input-field textarea {
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  font-family: 'Cairo', sans-serif;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-field input:focus {
+  border-color: #25B6BA;
+}
+
+.consult-btn {
+  width: 100%;
+  padding: 15px;
+  background: #25B6BA;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.consult-btn:hover {
+  background: #1e9599;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 991px) {
+  .consult-content-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .consult-title {
+    font-size: 2.2rem;
+  }
+
+  .consult-features {
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  .consult-form-card {
+    width: 100%;
+    padding: 25px;
+  }
+}
+
+.consult-bg-shapes .shape {
+  position: absolute;
+  z-index: 1;
+  opacity: 0.3;
+}
+
+.circle-1 {
+  width: 200px;
+  height: 200px;
+  background: #E6D9F7;
+  border-radius: 50%;
+  top: -50px;
+  right: -50px;
+}

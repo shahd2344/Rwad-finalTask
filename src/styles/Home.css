@@ -1,0 +1,138 @@
+/* الإعدادات العامة */
+.home-page {
+    font-family: 'Cairo', sans-serif;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 100px 5%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: #fff;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+}
+
+.hero-text { flex: 1.2; text-align: right;  }
+.platform-label { color: #040C2B; font-size: 28px; font-weight: bold; margin-bottom: 20px; display: block; }
+.main-title { font-size: 2.2rem; color: #0d1b3e; line-height: 1.6; margin-bottom: 30px; font-weight: 400; }
+.cta-button { background-color: #D9D9D9; color: #040C2B; border: none; padding: 12px 35px; border-radius: 5px; cursor: pointer; font-weight: bold; }
+
+.hero-image-container { flex: 1; position: relative; }
+.main-hero-img { width: 100%; z-index: 2; position: relative; }
+
+.services-intro-section { padding: 60px 0; text-align: right; }
+.subtitle { color: #666; font-size: 1.1rem; margin-bottom: 15px; display: block; }
+.services-title { font-size: 2rem; color: #0d1b3e; font-weight: 800; line-height: 1.4; }
+
+
+
+
+.why-us-section { padding: 100px 10%; text-align: right;}
+.why-us-container { display: flex; align-items: center; gap: 80px; }
+.why-us-image-wrapper { flex: 1; position: relative; }
+.why-us-img { width: 100%; z-index: 2; position: relative; }
+.why-us-text { flex: 1.2; }
+.why-us-heading { font-size: 2rem; color: #0d1b3e; margin-bottom: 25px; line-height: 1.5; }
+.why-us-description { color: #555; line-height: 2; font-size: 1.1rem; }
+/* --- Testimonials Section Styles --- */
+.testimonials-section {
+  padding: 80px 0;
+  background-color: #fff;
+  position: relative;
+}
+
+.testimonials-header {
+  margin-bottom: 50px;
+}
+
+.highlight-dark {
+  border-bottom: 4px solid #0f172a;
+}
+
+.underline-blue {
+  background: linear-gradient(to top, #dbeafe 40%, transparent 40%);
+  padding: 0 5px;
+}
+
+.testimonial-card {
+  max-width: 850px;
+  margin: 0 auto;
+  position: relative;
+  background: #fff;
+  padding: 20px;
+}
+
+.top-arrow-icon {
+  position: absolute;
+  top: -40px;
+  right: 40%;
+  width: 30px;
+}
+
+.card-inner-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  text-align: right;
+}
+
+.quote-paragraph {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.client-name {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.client-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 30px;
+  object-fit: cover;
+  /* إضافة تأثير انحناء بسيط كما في الصورة */
+  box-shadow: 15px 15px 0px #f8fafc; 
+}
+
+/* التنسيقات السفلية والديكور */
+.testimonials-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  position: relative;
+}
+
+.large-dot-decoration {
+  width: 22px;
+  height: 22px;
+  background-color: #e9d5ff;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+@media (max-width: 992px) {
+    .services-bottom-grid { grid-template-columns: 1fr; gap: 50px; }
+    .service-dark-card { border-left: none; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 40px; }
+    .hero-container, .why-us-container { flex-direction: column; text-align: center; }
+}
